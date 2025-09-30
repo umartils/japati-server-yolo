@@ -1,0 +1,5 @@
+cd /d D:\Koding\klien-yolo
+
+conda activate klien-yolo
+
+python client.py
